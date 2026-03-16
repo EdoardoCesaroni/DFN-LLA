@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dfn-lla"
+version = "1.0.0"
+description = "Derivative-Free Bilevel Optimization with Inexact Lower-Level Solutions"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Academic and Research License"}
+authors = [
+    {name = "Edoardo Cesaroni"},
+    {name = "Giampaolo Liuzzi"},
+    {name = "Stefano Lucidi"},
+]
+keywords = ["bilevel optimization", "derivative-free", "direct search"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "sympy>=1.12",
+    "sobol_seq>=0.2",
+]
+
+[project.optional-dependencies]
+benchmark = [
+    "matplotlib>=3.7",
+    "pandas>=2.0",
+    "openpyxl>=3.1",
+    "tqdm>=4.60",
+]
+
+[project.urls]
+Homepage = "https://github.com/EdoardoCesaroni/DFN-LLA"
+Repository = "https://github.com/EdoardoCesaroni/DFN-LLA"
+Issues = "https://github.com/EdoardoCesaroni/DFN-LLA/issues"
+
+[tool.setuptools.packages.find]
+include = ["dfn_lla*"]
+
+[tool.setuptools.package-data]
+dfn_lla = ["problems.json"]
