@@ -41,7 +41,7 @@ $$
 \min_{x \in [\ell,u]} \quad & F(x, y) \\
 \text{s.t.} \quad 
 & G(x,y) \le 0, \\
-& y \in \mathcal{R(x)} = \arg\min_{y} \{ f(x,y) : g(x,y) \le 0 \}.
+& y = y(x) \in \arg\min_{y} \{ f(x,y) : g(x,y) \le 0 \}.
 \end{aligned}
 $$
 
