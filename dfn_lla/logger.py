@@ -55,9 +55,9 @@ class PerformanceLogger:
         viol_upper: float,
         penalty_parameter: float | np.ndarray | None,
         alfa_max: float,
-        zeta: float,
         start_times: tuple,
         eval_counts: list,
+        zeta: float,
         flag: str,
         f_lower: float,
         kkt: Sequence[float],
@@ -141,7 +141,7 @@ class PerformanceLogger:
             if kkt and kkt[1] != float("inf")
             else float("inf")
         )
-
+        
         row = [
             float(F_upper),
             float(viol_upper),

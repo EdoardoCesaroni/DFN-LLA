@@ -310,12 +310,13 @@ If you use this software in your research, please cite:
 
 ```bibtex
 @article{cesaroni2026dfnlla,
-  title   = {Derivative-Free Bilevel Optimization with Inexact
-             Lower-Level Solutions},
-  author  = {Cesaroni, Edoardo and Liuzzi, Giampaolo and Lucidi, Stefano},
-  journal = {SIAM Journal on Optimization},
-  year    = {2026},
-  note    = {Submitted}
+  title         = {Derivative-Free Bilevel Optimization with Inexact Lower-Level Solutions},
+  author        = {Cesaroni, Edoardo and Liuzzi, Giampaolo and Lucidi, Stefano},
+  year          = {2026},
+  archivePrefix = {arXiv},
+  eprint        = {XXXX.XXXXX},
+  primaryClass  = {math.OC},
+  note          = {Submitted}
 }
 ```
 
