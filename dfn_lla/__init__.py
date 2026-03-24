@@ -8,7 +8,7 @@ Reference
 E. Cesaroni, G. Liuzzi, S. Lucidi,
 "Derivative-Free Bilevel Optimization with Inexact Lower-Level Solutions",
 
-arXiv preprint arXiv:XXXX.XXXXX.
+arXiv preprint arXiv:2603.20759.
 
 """
 

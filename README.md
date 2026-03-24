@@ -309,14 +309,14 @@ Run `python scripts/run_benchmark.py --help` for all CLI options.
 If you use this software in your research, please cite:
 
 ```bibtex
-@article{cesaroni2026dfnlla,
-  title         = {Derivative-Free Bilevel Optimization with Inexact Lower-Level Solutions},
-  author        = {Cesaroni, Edoardo and Liuzzi, Giampaolo and Lucidi, Stefano},
-  year          = {2026},
-  archivePrefix = {arXiv},
-  eprint        = {XXXX.XXXXX},
-  primaryClass  = {math.OC},
-  note          = {Submitted}
+@misc{cesaroni2026derivativefreebileveloptimizationinexact,
+      title={Derivative-Free Bilevel Optimization with Inexact Lower-Level Solutions}, 
+      author={Edoardo Cesaroni and Giampaolo Liuzzi and Stefano Lucidi},
+      year={2026},
+      eprint={2603.20759},
+      archivePrefix={arXiv},
+      primaryClass={math.OC},
+      url={https://arxiv.org/abs/2603.20759}, 
 }
 ```
 
