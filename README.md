@@ -77,7 +77,7 @@ At least one must be available:
 
 | Backend          | Install                                | Notes |
 |------------------|----------------------------------------|-------|
-| **Uno** (default)| `pip install unopy`                    | Wraps Uno/filterSQP; provides native KKT metrics |
+| **Uno** (default)| `pip install unopy`                    | Wraps Uno; provides native KKT metrics |
 | **Knitro**       | Requires a valid Artelys licence       | Also provides native KKT metrics |
 | **SLSQP**        | Included in SciPy                      | KKT metrics reconstructed via finite differences |
 | **trust-constr** | Included in SciPy                      | Same as SLSQP |
